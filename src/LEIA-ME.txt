@@ -1,0 +1,101 @@
+==========================================
+  BOOST PERFORMANCE CS2  __VERSAO__
+  Assistente em etapas
+  Criado por DNL - steamcommunity.com/id/danninu
+==========================================
+
+O QUE É
+Um assistente que deixa o PC pronto para o Counter-Strike 2 em
+9 etapas. Você avança uma etapa por vez, vê o motivo de cada ajuste
+e nada é aplicado sem clicar em "Aplicar". Tudo o que muda fica
+guardado para o botão "Desfazer".
+Não injeta nada no CS2 e não mexe no jogo enquanto ele roda: é
+seguro para VAC e FACEIT. Não desliga antivírus, Windows Update,
+integridade de memória nem outras proteções que a FACEIT exige.
+
+------------------------------------------
+COMO ABRIR
+------------------------------------------
+Dois cliques em:  Boost Performance CS2_v.NN.exe
+(ou, na pasta da versão: Abrir Boost Performance CS2.cmd)
+Aceite o "Sim" do Administrador.
+
+Primeira vez num PC novo: o Windows pode mostrar "O Windows protegeu
+o computador" (o app ainda não tem assinatura digital). Clique em
+"Mais informações" e depois em "Executar assim mesmo".
+
+Entre no Windows com a conta de quem joga. Use cabo de rede se puder
+e deixe notebook na tomada.
+
+------------------------------------------
+AS 9 ETAPAS
+------------------------------------------
+1. DIAGNÓSTICO (só leitura)
+   Processador, vídeo, memória (XMP/EXPO e dual channel), placa-mãe,
+   discos, Windows, monitores (Hz), rede, programas abertos e na
+   inicialização, requisitos da FACEIT, Steam e CS2.
+
+2. BENCHMARK "ANTES"
+   Abre o CS2 direto no mapa "CS2 FPS BENCHMARK" da Oficina (inscreva-
+   se no mapa se o app pedir). O teste roda sozinho por uns 2 minutos:
+   não mexa no PC. Mede FPS médio, 1% low, 0,1% low, tempo por quadro,
+   uso do processador e da placa de vídeo e mostra o gargalo.
+   Com o "-condebug" da Etapa 5, funciona até com o CS2 já aberto.
+
+3. DRIVERS (só leitura)
+   Vídeo, rede, chipset, aparelhos sem driver, placa-mãe e BIOS.
+   Não instala nada: no final ficam os links oficiais.
+   IMPORTANTE: baixe drivers e BIOS só da SUA revisão de placa-mãe
+   (a revisão vem impressa na placa e na caixa, ex.: "REV 1.3").
+   Botão "Copiar modelos do hardware" para colar no site do fabricante.
+
+4. WINDOWS E REDE
+   Plano de energia, Modo de Jogo, gravação da Game Bar, agendamento
+   de GPU, jogos em janela, GPU dedicada para o CS2, efeitos visuais,
+   apps em segundo plano, programas na inicialização (você escolhe),
+   pausa do Windows Update (7 dias), Hz máximo do monitor e ajustes da
+   placa de rede. Cria ponto de restauração e mede a rede antes e
+   depois (ping, jitter, perda e rede ocupada).
+
+5. STEAM
+   Limpa as opções de inicialização do CS2 (tira parâmetros antigos do
+   CS:GO e os que atrapalham, como -threads e -high). Modo Automático
+   (fecha a Steam, guarda cópia, edita e abre de novo) ou Manual.
+   Com 2 ou mais contas, detecta a que mais joga CS2 (dá para trocar).
+
+6. PAINEL NVIDIA (só leitura)
+   Lê o perfil do CS2 no driver e diz o que mudar no Painel de Controle
+   NVIDIA: energia, V-Sync, filtragem de textura, limite de FPS e Hz.
+   Vibração digital aparece como sugestão opcional.
+
+7. GRÁFICOS DO CS2
+   Ajusta os gráficos para FPS sem perder visibilidade (o app nunca
+   abaixa as sombras) e instala o autoexec com o limite de FPS certo
+   para o seu monitor. O CS2 precisa estar fechado.
+
+8. BENCHMARK "DEPOIS"
+   Mesmo teste da Etapa 2. Mostra o ganho em números e porcentagem.
+   A opção "Intermediário" serve para testar um ajuste de cada vez.
+
+9. RELATÓRIO
+   Página com antes e depois, tudo o que mudou e o que ainda vale fazer
+   na BIOS (XMP/EXPO, Resizable BAR). Abre no navegador.
+
+Nas etapas 1, 8 e 9 o botão "Analisar com o Claude" abre uma conversa
+nova no Claude e cola o texto inteiro; é só conferir e enviar.
+
+------------------------------------------
+DESFAZER
+------------------------------------------
+Cada etapa que muda algo tem o botão "Desfazer".
+Os backups ficam em:  %LOCALAPPDATA%\BoostPerformanceCS2
+(não apague essa pasta se quiser poder desfazer depois)
+Resultados, relatório e log.txt também ficam lá (pasta resultados).
+
+------------------------------------------
+GOSTOU?
+------------------------------------------
+Envie seu feedback no meu perfil da Steam:
+  https://steamcommunity.com/id/danninu/
+Apoie o desenvolvimento com uma skin de CS:
+  https://steamcommunity.com/tradeoffer/new/?partner=41819036&token=cgl2ahhk
